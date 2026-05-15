@@ -15,3 +15,5 @@ It performs basic operations like addition, subtraction, multiplication, and div
 - HTML
 - CSS
 - JavaScript
+## Live demo
+https://pranitha-tech22.github.io/simple-calculator/
