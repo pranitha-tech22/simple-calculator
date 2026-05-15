@@ -1,0 +1,67 @@
+<body>
+    <center>
+        
+<h1>CALCULATOR</h1>
+<input type="number" id="one" class="five">
+<input type="number" id="two" class="seven">
+<p id="three">RESULT</p>
+<button class="four" onclick="add()">add</button>
+<button class="six" onclick="subtract()">subtract</button>
+<button class="eight" onclick="multiply()">Multiply</button>
+<button class="nine" onclick="divide()">Divide</button>
+</center>
+
+<style>
+body{
+    background-color: lightblue;
+}
+.five{
+background-color: black;
+color:red;
+}
+.seven{
+    background-color: black;
+    color: red;
+}
+.four,.six,.eight,.nine{
+    background-color: pink;
+}
+</style>
+<script>
+    var input1=document.getElementById("one")
+    var input2=document.getElementById("two")
+    var ans=document.getElementById("three")
+
+    function add(){
+        alert("working")
+        
+        var num1=input1.value
+    var num2=input2.value
+    console.log(num1,num2)
+        var total=Number(num1)+Number(num2)
+        ans.textContent=total
+    }
+    function subtract(){
+        var num1=input1.value
+    var num2=input2.value
+    var total1=Number(num1)-Number(num2)
+    ans.textContent=total1
+
+    }
+    function multiply(){
+        var num1=input1.value
+    var num2=input2.value
+    var total2=Number(num1)*Number(num2)
+    ans.textContent=total2
+
+    }
+    function divide(){
+        var num1=input1.value
+    var num2=input2.value
+    var total3=Number(num1)/Number(num2)
+    ans.textContent=total3
+
+    }
+    </script>
+    </body>
+    
